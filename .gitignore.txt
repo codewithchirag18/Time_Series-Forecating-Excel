@@ -1,0 +1,17 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.tmp
+~$*
+
+# Office temporary files
+*.lock
+*.swp
+
+# Ignore big files if generated accidentally
+*.zip
+*.rar
+*.7z
